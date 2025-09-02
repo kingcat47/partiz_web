@@ -1,15 +1,16 @@
+import LoginModal from "@/components/auth/login/login-modal";
 import AuthLayout from "@/components/layouts/auth";
 import { Header } from "@/components/ui";
 
-const Login = () => {
+export default function Login() {
   return (
     <>
       <Header />
       <AuthLayout>
-        a
+        
+            <LoginModal />
+
       </AuthLayout>
     </>
   );
 };
-
-export default Login;
